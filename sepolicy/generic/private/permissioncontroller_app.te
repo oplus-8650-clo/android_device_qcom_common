@@ -1,0 +1,4 @@
+# SPDX-FileCopyrightText: Paranoid Android
+# SPDX-License-Identifier: Apache-2.0
+
+hal_client_domain(permissioncontroller_app, vendor_hal_qspmhal)

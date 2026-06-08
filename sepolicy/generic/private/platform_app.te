@@ -1,0 +1,5 @@
+# SPDX-FileCopyrightText: Paranoid Android
+# SPDX-License-Identifier: Apache-2.0
+
+# SystemUI reads the Bluetooth LE Audio configuration.
+get_prop(platform_app, bluetooth_lea_prop)
