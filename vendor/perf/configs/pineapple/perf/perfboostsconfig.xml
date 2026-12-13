@@ -336,7 +336,7 @@
         <!-- CPUBOOST_MIN_FREQ BIG Core resource opcode, value-->
         <!-- PID Affine opcode,value -->
         <Config
-            Id="0x000010A9" Enable="true" Timeout="400"  Target="cliffs" Fps="60, 90"
+            Id="0x000010A9" Enable="true" Timeout="400"  Target="cliffs" Fps="60, 90, 120"
             Resources="0x40800000, 1500, 0x42C20000, 1" />
 
     <!--Vertical Scroll boost-->
