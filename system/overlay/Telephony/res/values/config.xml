@@ -61,4 +61,7 @@
     <!-- Whether the device supports dialing emergency RTT calls when there's no SIM
          card installed -->
     <bool name="config_support_simless_emergency_rtt">true</bool>
+
+    <!-- Show the existing call connection vibration and tone switches. -->
+    <bool name="show_call_connected_indicator_preference">true</bool>
 </resources>
