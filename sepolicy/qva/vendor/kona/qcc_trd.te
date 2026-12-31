@@ -34,9 +34,5 @@
 hal_server_domain(vendor_qcc_trd, vendor_hal_qccvndhal)
 hal_attribute_hwservice(vendor_hal_qccvndhal, vendor_hal_qccvndhal_hwservice)
 
-#Allow hwbinder call from hal client to server
-binder_call(vendor_hal_qccvndhal_client, vendor_hal_qccvndhal_server)
-binder_call(vendor_hal_qccvndhal_server, vendor_hal_qccvndhal_client)
-
 #allow access to qccsyshal
 hal_client_domain(vendor_qcc_trd, vendor_qccsyshal);

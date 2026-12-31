@@ -1,7 +1,3 @@
-# Access to wakelock sysfs
-wakelock_use(vendor_spdaemon)
-
-binder_call(vendor_spdaemon, servicemanager)
 hal_client_domain(vendor_spdaemon, vendor_hal_qms_qti)
 
 #Allow to access SPU-DC at /mnt/vendor/persist/spudc

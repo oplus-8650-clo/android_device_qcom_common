@@ -26,4 +26,3 @@
 # IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 hal_client_domain(vendor_hal_trustedui_qti, vendor_hal_eid);
-allow vendor_hal_trustedui_qti vendor_membuf_dev:chr_file r_file_perms;

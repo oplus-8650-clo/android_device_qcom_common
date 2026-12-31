@@ -37,6 +37,3 @@
 userdebug_or_eng(`
   allow init tmpfs:blk_file { ioctl read write open getattr };
 ')
-
-allow init firmware_file:filesystem getattr;
-allow init bt_firmware_file:filesystem getattr;

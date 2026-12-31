@@ -16,8 +16,6 @@ allow vendor_nicmd vendor_nicmd:capability {
 #Allow logging
 allow vendor_nicmd vendor_smem_log_device:chr_file rw_file_perms;
 
-allow vendor_nicmd netutils_wrapper:process sigkill;
-
 #Allow operations on different types of sockets
 allow vendor_nicmd vendor_nicmd:rawip_socket { create getopt setopt write };
 
