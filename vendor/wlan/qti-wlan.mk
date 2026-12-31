@@ -47,7 +47,9 @@ PRODUCT_PACKAGES += \
     android.hardware.wifi.supplicant-V1-ndk.vendor \
     vendor.qti.hardware.wifi.supplicant-V1-ndk.vendor
 
-PRODUCT_SOONG_NAMESPACES += hardware/qcom/wlan/qcwcn
+PRODUCT_SOONG_NAMESPACES += \
+    hardware/qcom/wlan/qcwcn \
+    hardware/qcom/wlan/qcwcn/wpa_supplicant_8_lib
 
 # For mk config
 CONFIG_IEEE80211AC := true
