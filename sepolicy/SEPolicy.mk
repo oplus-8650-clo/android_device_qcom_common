@@ -10,6 +10,19 @@ BOARD_VENDOR_SEPOLICY_DIRS += \
     $(COMMON_SEPOLICY_PATH)/generic/vendor/$(TARGET_SEPOLICY_DIR) \
     $(COMMON_SEPOLICY_PATH)/qva/vendor/$(TARGET_SEPOLICY_DIR)
 
+# Use the platform USB supply label when Qualcomm already labels UCSI.
+ifeq (,$(filter niobe pineapple pitti pitti_32go seraph volcano,$(TARGET_SEPOLICY_DIR)))
+    BOARD_VENDOR_SEPOLICY_DIRS += $(COMMON_SEPOLICY_PATH)/generic/vendor/ucsi
+endif
+
+# Some Qualcomm platforms provide the service and app policies independently.
+ifeq (,$(wildcard device/qcom/sepolicy_vndr/generic/vendor/$(TARGET_SEPOLICY_DIR)/poweroptservice.te))
+    BOARD_VENDOR_SEPOLICY_DIRS += $(COMMON_SEPOLICY_PATH)/generic/vendor/poweropt
+endif
+ifeq (,$(wildcard device/qcom/sepolicy_vndr/qva/vendor/$(TARGET_SEPOLICY_DIR)/powermodule_app.te))
+    BOARD_VENDOR_SEPOLICY_DIRS += $(COMMON_SEPOLICY_PATH)/qva/vendor/powermodule
+endif
+
 ifneq (,$(filter userdebug eng, $(TARGET_BUILD_VARIANT)))
     SYSTEM_EXT_PUBLIC_SEPOLICY_DIRS += \
         $(COMMON_SEPOLICY_PATH)/qva/vendor/test
