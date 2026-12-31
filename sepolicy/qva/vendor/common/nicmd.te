@@ -22,6 +22,3 @@ allow vendor_nicmd vendor_nicmd:rawip_socket { create getopt setopt write };
 unix_socket_connect(vendor_nicmd, vendor_cnd, vendor_cnd);
 
 allow vendor_nicmd { vendor_wcnss_service_exec vendor_shell_exec }:file rx_file_perms;
-
-# Allow vendor_nicmd to set vendor properties
-set_prop(vendor_nicmd, vendor_data_ko_prop)
