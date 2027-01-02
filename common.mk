@@ -135,6 +135,12 @@ PRODUCT_MAX_PAGE_SIZE_SUPPORTED ?= 4096
 # Components
 include $(QCOM_COMMON_PATH)/components.mk
 
+# Expose the Qualcomm thermal HAL to products that select it.
+ifneq ($(wildcard vendor/qcom/opensource/thermal-hal/Android.bp),)
+PRODUCT_SOONG_NAMESPACES += \
+    vendor/qcom/opensource/thermal-hal
+endif
+
 # Filesystem
 TARGET_FS_CONFIG_GEN += $(QCOM_COMMON_PATH)/config.fs
 ifneq (,$(filter 3.18 4.4 4.9 4.14 4.19 5.4 5.10 5.15, $(TARGET_KERNEL_VERSION)))
